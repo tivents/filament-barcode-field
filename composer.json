@@ -40,8 +40,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Tivents\\FilamentBarcodeField\\": "src/",
-            "Tivents\\FilamentBarcodeField\\Database\\Factories\\": "database/factories/"
+            "Tivents\\FilamentBarcodeField\\": "src/"
         }
     },
     "autoload-dev": {
@@ -62,10 +61,7 @@
         "laravel": {
             "providers": [
                 "Tivents\\FilamentBarcodeField\\FilamentBarcodeFieldServiceProvider"
-            ],
-            "aliases": {
-                "FilamentBarcodeField": "Tivents\\FilamentBarcodeField\\Facades\\FilamentBarcodeField"
-            }
+            ]
         }
     },
     "config": {
