@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Tivents\FilamentBarcodeField\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class FilamentBarcodeFieldCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'filament-barcode-field';
 
     public $description = 'My command';
 
