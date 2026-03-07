@@ -13,7 +13,6 @@ use Livewire\Features\SupportTesting\Testable;
 use Spatie\LaravelPackageTools\Commands\InstallCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use Tivents\FilamentBarcodeField\Commands\FilamentBarcodeFieldCommand;
 use Tivents\FilamentBarcodeField\Testing\TestsFilamentBarcodeField;
 
 class FilamentBarcodeFieldServiceProvider extends PackageServiceProvider
@@ -111,9 +110,7 @@ class FilamentBarcodeFieldServiceProvider extends PackageServiceProvider
      */
     protected function getCommands(): array
     {
-        return [
-            FilamentBarcodeFieldCommand::class,
-        ];
+        return [];
     }
 
     /**
